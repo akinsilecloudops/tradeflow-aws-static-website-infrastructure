@@ -54,7 +54,7 @@ The infrastructure consists of Amazon S3 as the storage layer, CloudFront as the
 
 ### Architecture Diagram
 
-![TradeFlow AWS Architecture Diagram](docs/architecture.png)
+![TradeFlow AWS Architectural Diagram](<Architectural Diagram.png>)
 
 ## 4. Deployment Steps
 
